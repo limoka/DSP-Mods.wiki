@@ -19,7 +19,7 @@ This is a detailed guide on how to create custom machines for DSP. This guide as
 * Verta path: .Verta files contain baked animation data. You need this file only if your machines has animations. Use AnimationBakerWindow from unity folder to create it.
 * Lod Distance: How far from object do you need to be for it to become invisible (Vanilla buildings usually set it to values between 1000 and 5000)
 ![](https://raw.githubusercontent.com/kremnev8/DSP-Mods/master/Examples/22.png)
-***
+## Result
 Once you done this your prefab should look like this:
 ![](https://raw.githubusercontent.com/kremnev8/DSP-Mods/master/Examples/3.png)
 ## Baking mesh and animations
