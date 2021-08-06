@@ -4,3 +4,7 @@ This guide assumes you know BepInEx and have a working project for it. If you do
 2. After installing thunderkit ensure that you are able to add scripts from Assembly-CSharp. For example `UIButton` script
 3. If you need to add your scripts in unity, just add your built assembly to unity project with all of its dependecies.
 4. Also don't forget to add [unity folder](https://github.com/kremnev8/DSP-Mods/tree/master/Unity) to your project. It contains useful tools and utilities.
+## Dependencies from thunderstore
+If you are using Thunderkit adding external dependencies from thunderstore is easy:
+1. Click on `thunderkit` in context menu and select `settings`. Find an option to select `thunderstore link`. Set it to `https://dsp.thunderstore.io/` 
+2. Click on `thunderkit` in context menu and select `packages`. In new window you should see word `Thunderstore`, expand it and you should see all needed dependecies like `BepInEx` or `LDBTool`
