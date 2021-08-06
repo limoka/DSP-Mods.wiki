@@ -11,7 +11,6 @@ This is a detailed guide on how to create custom machines for DSP. This guide as
 5. Add scrips from DSP: 
 * `BuildConditionConfig`. Describes certain requirements about a machine, like where it can be built. To fill land points or water points I suggest using gameobjects to determine position values.
 * `SlotConfig`. Defines everything related to selection. Copy your collider size and center to its fields. It also allows to define where belts or inserters can connect.
-
 ![](https://raw.githubusercontent.com/kremnev8/DSP-Mods/master/Examples/21.png)
 * `PowerDesc`. Defines how this machines relates to power system. You can set it to be a power node, generator or consumer.
 6. Add empty game object called `LOD` and add `LODModelDesc` script to it. Here you need to define a few very important things.
@@ -27,10 +26,8 @@ Once you done this your prefab should look like this:
 1. Exit of out prefab window and select you prefab in scene
 2. Go to `Window->DSP Tools->Verta Animation Baker` You should see AnimationBaker window popup 
 ![](https://raw.githubusercontent.com/kremnev8/DSP-Mods/master/Examples/4.png)
-3. If your mesh HAS animations select your animation clip, otherwise click `No animations` 
-
+3. If your mesh HAS animations select your animation clip, otherwise click `No animations`    
 ![](https://raw.githubusercontent.com/kremnev8/DSP-Mods/master/Examples/41.png)
-
 4. Click Bake
 
 
