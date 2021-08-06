@@ -11,6 +11,7 @@ This is a detailed guide on how to create custom machines for DSP. This guide as
 5. Add scrips from DSP: 
 * `BuildConditionConfig`. Describes certain requirements about a machine, like where it can be built. To fill land points or water points I suggest using gameobjects to determine position values.
 * `SlotConfig`. Defines everything related to selection. Copy your collider size and center to its fields. It also allows to define where belts or inserters can connect.
+
 ![](https://raw.githubusercontent.com/kremnev8/DSP-Mods/master/Examples/21.png)
 * `PowerDesc`. Defines how this machines relates to power system. You can set it to be a power node, generator or consumer.
 6. Add empty game object called `LOD` and add `LODModelDesc` script to it. Here you need to define a few very important things.
