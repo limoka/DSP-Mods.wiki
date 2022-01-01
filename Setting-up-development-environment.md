@@ -4,7 +4,7 @@ This guide assumes you know BepInEx and have a working project for it. If you do
 1. Create unity project and add [ThunderKit](https://github.com/PassivePicasso/ThunderKit) to your project. Follow its initial setup guide, then continue this one. Using Thunderkit is not mandatory, but it creates more stable environment.
 2. After installing Thunderkit ensure that you are able to add scripts from Assembly-CSharp. For example `UIButton` script
 3. If you need to add your scripts in unity, just add your built assembly to unity project with all of its dependecies.
-4. Also don't forget to copy files from [unity folder](https://github.com/kremnev8/DSP-Mods/tree/master/Unity) to `Assets` folder your in project. It contains useful tools and utilities.
+4. Also don't forget to copy files from [unity folder](https://github.com/kremnev8/DSP-Mods/tree/master/Unity) to `Assets` folder in your project. It contains useful tools and utilities.
 ## Dependencies from thunderstore
 If you are using Thunderkit adding external dependencies from thunderstore is easy:
 1. Click on `thunderkit` in context menu and select `settings`. Find an option to select `thunderstore link`. Set it to `https://dsp.thunderstore.io/` 
