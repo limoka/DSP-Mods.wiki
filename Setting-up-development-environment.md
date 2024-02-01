@@ -7,7 +7,7 @@ This guide assumes you know BepInEx and have a working project for it. If you do
 4. Also don't forget to copy files from [unity folder](https://github.com/kremnev8/DSP-Mods/tree/master/Unity) to `Assets` folder in your project. It contains useful tools and utilities. You will also need to install `CommonAPI` Thunderstore package to use some scripts.
 ## Dependencies from thunderstore
 If you are using Thunderkit adding external dependencies from thunderstore is easy:
-1. Click on `thunderkit` in context menu and select `settings`. Find an option to select `thunderstore link`. Set it to `https://dsp.thunderstore.io/` 
+1. Click on `thunderkit` in context menu and select `settings`. Find an option to select `thunderstore link`. Set it to `https://dsp.thunderstore.io` 
 2. Click on `thunderkit` in context menu and select `packages`. In new window you should see word `Thunderstore`, expand it and you should see all needed dependecies like `BepInEx` or `LDBTool`
 
 ## Troubleshooting
