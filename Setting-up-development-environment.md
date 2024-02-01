@@ -11,5 +11,5 @@ If you are using Thunderkit adding external dependencies from thunderstore is ea
 2. Click on `thunderkit` in context menu and select `packages`. In new window you should see word `Thunderstore`, expand it and you should see all needed dependecies like `BepInEx` or `LDBTool`
 
 ## Troubleshooting
-- If you have issues installing Thunderkit like this one: `Assembly has reference to non-existent assembly 'Unity.PerformanceTesting'`, try installing `com.unity.test-framework.performance` package. Do note that it is a preview package.
+- If you have issues installing Thunderkit like this one: `Assembly has reference to non-existent assembly 'Unity.PerformanceTesting'`, try installing `com.unity.test-framework.performance` and addressables packages. Do note that `com.unity.test-framework.performance` is a preview package.
 - If you have installed a Thunderstore package, but have issues referencing it, try enabling `Auto Reference` on its assembly. You can find this option when you select assembly in `Project` tab located at `Packages/<Package name here>/`. There might be more folders there, just find the main package assembly.
